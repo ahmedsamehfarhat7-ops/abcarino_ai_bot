@@ -43,7 +43,7 @@ async def start_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> N
     chat_id = update.effective_chat.id
     conversation_history[chat_id] = []
     await update.message.reply_text(
-        "أهلاً! أنا بوت بيرد عليك باستخدام Gemini 🤖\n"
+        "أهلاً! عمك رفاعي معاااك 🤖\n"
         "ابعتلي أي رسالة وهرد عليك.\n"
         "استخدم /reset لو عايز تبدأ محادثة جديدة."
     )
