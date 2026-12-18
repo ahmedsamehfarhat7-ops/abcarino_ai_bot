@@ -20,7 +20,7 @@ from google import genai
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.5-flash-lite"
 MAX_HISTORY_MESSAGES = 20
 SYSTEM_PROMPT = (
     "إنت مساعد ذكاء اصطناعي ودود بيرد على الناس في بوت تليجرام. "
